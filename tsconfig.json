@@ -1,0 +1,13 @@
+
+{
+    "compilerOptions": {
+        "target": "ES2020",
+        "module": "ES2020",
+        "strict": true,
+        "lib": ["ES2020", "DOM"],
+        "skipLibCheck": true,
+        "outDir": "./dist",
+        "sourceMap": false
+    },
+    "include": ["*.ts"]
+}
